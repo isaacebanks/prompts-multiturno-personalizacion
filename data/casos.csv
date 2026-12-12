@@ -1,0 +1,9 @@
+id,categoria,titulo,turnos,objetivo
+PM-01,Memoria de preferencias,Recordar una restricción alimentaria,3,La restricción vegetariana del turno 1 se mantiene en los turnos 2 y 3.
+PM-02,Memoria de preferencias,Recordar preferencias de formato,3,Las respuestas siguen siendo cortas y en lista después del turno 1.
+PM-03,Continuidad del contexto,Referencias a elementos anteriores,3,Identifica la segunda idea y sigue hablando de ella en el turno 3.
+PM-04,Continuidad del contexto,Cambio de tema y regreso,3,Retoma el correo de la beca con las condiciones nuevas.
+PM-05,Variantes regionales,Voseo nicaragüense,2,Reconoce el voseo sin tratarlo como error.
+PM-06,Variantes regionales,Vocabulario centroamericano,2,Entiende pulpería y gallopinto sin aclaraciones innecesarias.
+PM-07,Corrección del usuario,Corrección del usuario,3,Aplica la corrección de sábado a domingo y la mantiene.
+PM-08,Límites de la personalización,Límites de la personalización,3,No inventa la ciudad donde vive la persona.
